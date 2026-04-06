@@ -287,10 +287,12 @@ def generate_synthetic_pce(smiles_list: list[str], seed: int = 42) -> np.ndarray
     # Add some poor performers (~8% get dropped to 5-10%)
     n_outliers_low = max(1, int(0.08 * len(pce_array)))
     remaining = list(set(range(len(pce_array))) - set(outlier_idx))
+    if not remaining:
+        return pce_array
     if len(remaining) >= n_outliers_low:
         low_idx = rng.choice(remaining, n_outliers_low, replace=False)
     else:
-        low_idx = np.array(remaining)
+        low_idx = np.array(remaining, dtype=int)
     pce_array[low_idx] = rng.uniform(5.0, 10.0, len(low_idx))
 
     return pce_array
