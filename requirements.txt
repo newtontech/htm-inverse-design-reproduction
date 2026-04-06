@@ -1,0 +1,14 @@
+rdkit
+torch
+gpytorch
+botorch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+umap-learn
+ase
+jupyter
+nbformat
+tqdm
