@@ -1,0 +1,8 @@
+MW
+num_rotatable_bonds
+approx_LUMO
+approx_HOMO
+TPSA
+num_H_donors
+fraction_sp2
+num_H_acceptors
